@@ -10,7 +10,7 @@
 ## GitHub Stats
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sonnesen&theme=transparent&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=1rods&theme=bear&background=000&border=#4747d1&dates=FFF)](https://github.com/1rods)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=sonnesen&theme=bear&background=000&border=#4747d1&dates=FFF)](https://github.com/sonnesen)
 
 ## Minhas Contribuições
 [![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=sonnesen&repo=dio-lab-open-source&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)](https://github.com/sonnesen/dio-lab-open-source)
